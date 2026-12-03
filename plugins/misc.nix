@@ -2,7 +2,6 @@
   vim = {
     assistant.copilot = {
       enable = true;
-      cmp.enable = true;
 
       mappings = {
         suggestion = {
@@ -11,6 +10,11 @@
           dismiss = "<C-]>";
         };
       };
+    };
+    autocomplete.blink-cmp.sourcePlugins.copilot = {
+      enable = true;
+      package = pkgs.vimPlugins.blink-copilot;
+      module = "blink-copilot";
     };
     utility.vim-wakatime.enable = true;
 
